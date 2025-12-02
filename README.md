@@ -12,6 +12,7 @@ Includes database schema, sample data, and real SaaS business metrics such as MR
 
 ## Project Structure
 
+```txt
 subscription-saas-sql/
 │── README.md
 │── schema.sql
@@ -24,7 +25,7 @@ subscription-saas-sql/
     ├── active_subscriptions.sql
     ├── lifetime_value.sql
     └── subscribers_by_plan.sql
-
+```
 
 
 ## How to Run
