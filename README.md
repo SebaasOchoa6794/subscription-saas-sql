@@ -17,13 +17,14 @@ subscription-saas-sql/
 │── schema.sql
 │── seed.sql
 └── queries/
-├── mrr.sql
-├── arr.sql
-├── churn_rate.sql
-├── failed_payments.sql
-├── active_subscriptions.sql
-├── lifetime_value.sql
-└── subscribers_by_plan.sql
+    ├── mrr.sql
+    ├── arr.sql
+    ├── churn_rate.sql
+    ├── failed_payments.sql
+    ├── active_subscriptions.sql
+    ├── lifetime_value.sql
+    └── subscribers_by_plan.sql
+
 
 
 ## How to Run
