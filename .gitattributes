@@ -1,0 +1,2 @@
+# Count SQL files in the language shown by GitHub
+*.sql linguist-language=SQL linguist-detectable
